@@ -36,3 +36,5 @@ Consulta la guía **"Actividad Práctica – Git, GitFlow y Trunk-Based
 Development"** entregada por el docente. Este repositorio es el punto de
 partida: se sube tal cual a GitHub y desde ahí cada estudiante/equipo trabaja
 siguiendo las instrucciones de la guía.
+
+## cambio de alan
